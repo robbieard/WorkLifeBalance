@@ -1,0 +1,3 @@
+# Icon placeholder
+# Ganti file ini dengan icon.png yang sudah disiapkan di assets/image/icon.png
+# Ukuran yang disarankan: 1024x1024 pixels untuk hasil terbaik
